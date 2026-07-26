@@ -1,0 +1,7 @@
+{
+    "SmeltingTimeMultiplier": 1,
+    "NoduleMinDepth": 60,
+    "EnableNewMetals": true,
+    "EnableExtraMetals": false,
+    "EnableNodules": true
+}

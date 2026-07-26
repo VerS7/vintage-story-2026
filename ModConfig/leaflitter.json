@@ -1,0 +1,18 @@
+{
+    "KeepLeavesTrees": [
+        "acacia",
+        "baldcypress",
+        "bamboo",
+        "ebony",
+        "cypress",
+        "mediterraneancypress",
+        "kapok",
+        "pine",
+        "purpleheart",
+        "redwood"
+    ],
+    "MaxNaturalLayers": 3,
+    "MulchDurationMonths": 0.2,
+    "DecayInSpring": true,
+    "ForestFloorConversion": true
+}
